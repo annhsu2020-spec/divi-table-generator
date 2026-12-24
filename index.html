@@ -16,6 +16,33 @@ body .border-l-green-500{border-left-color:#22c55e}
 .preview-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}.device-buttons{display:flex;flex-wrap:wrap;gap:4px;background:#f3f4f6;padding:4px;border-radius:8px}.device-buttons button{padding:6px 9px;background:transparent;border-radius:5px;font-size:13px;white-space:nowrap}.device-buttons button[aria-pressed=true]{background:#fff;color:#166534;box-shadow:0 1px 3px #0002;font-weight:600}
 .preview-stage{background:#f3f4f6;overflow-x:auto;padding:12px;border:1px dashed #d1d5db;border-radius:8px;min-width:0}.preview-frame{background:white;padding:12px;border:1px solid #e5e7eb;border-radius:6px;margin-inline:auto;box-sizing:border-box;width:100%;min-width:0}.preview-stage[data-fixed=true] .preview-frame{margin-inline:0}.preview-frame #previewContainer{padding:0;border:0;border-radius:0;overflow:visible}.preview-info{font-size:13px;color:#6b7280;line-height:1.5;margin:8px 0 0}.option-list{display:grid;gap:9px;font-size:13px;margin-top:12px}.option-list label{display:flex;align-items:flex-start;gap:8px}.option-list input{margin-top:3px;accent-color:#16a34a}.color-invalid{outline:1px solid #dc2626!important}.notice{font-size:13px;color:#92400e;margin-top:8px}.copy-header{gap:12px;flex-wrap:wrap}.copy-header button{flex:none}.preview-frame table{max-width:none}#highlightColorGroup input:disabled{cursor:not-allowed}
 @media(max-width:600px){body.p-6{padding:12px}.p-5{padding:14px}.p-6{padding:16px}.gap-6{gap:16px}.space-y-6>*+*{margin-top:16px}.text-2xl{font-size:1.2rem}.grid-cols-2.gap-4{gap:10px}.w-12{width:33px}.preview-stage{padding:6px}.preview-frame{padding:6px}.copy-header button{width:100%;justify-content:center}}
+
+[hidden]{display:none!important}
+.editor-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.editor-mode{display:flex;gap:4px;background:#f3f4f6;padding:4px;border-radius:8px;flex-wrap:wrap}
+.editor-mode button{background:transparent;padding:7px 14px;border-radius:5px;font-size:14px;color:#4b5563}
+.editor-mode button[aria-pressed=true]{background:white;color:#166534;font-weight:600;box-shadow:0 1px 3px #0002}
+.editor-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
+.editor-group{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:0 8px 0 0;border-right:1px solid #e5e7eb}
+.editor-group:last-child{border:0}.editor-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:13px;font-weight:500;border:1px solid #d1d5db;border-radius:6px;background:white;padding:7px 10px;white-space:nowrap;min-height:34px}
+.editor-btn:hover:not(:disabled){background:#f0fdf4;border-color:#86efac;color:#166534}
+.editor-btn.danger:hover:not(:disabled){background:#fef2f2;border-color:#fca5a5;color:#b91c1c}
+.editor-btn[aria-pressed=true]{background:#fdf4ec;color:#a84b00;border-color:#e7c0a3}
+.editor-btn:disabled{opacity:.4}.editor-meta{display:flex;gap:10px;flex-wrap:wrap;color:#6b7280;font-size:13px;margin-bottom:8px}
+.editor-meta strong{color:#2e5c9b;font-weight:600}.editor-scroll{overflow:auto;max-height:530px;border:1px solid #d6e2ea;border-radius:7px;min-width:0}
+.editable-grid{width:100%;border-collapse:separate;border-spacing:0;table-layout:auto}
+.editor-axis{position:sticky;top:0;z-index:2;font-size:12px;text-align:center;background:#f1f5f9;color:#53657a;border-bottom:1px solid #d6e2ea;border-right:1px solid #d6e2ea;padding:7px;min-width:37px}
+.row-axis{position:static;font-weight:500;min-width:35px;width:35px}
+.editor-cell{position:relative;border-right:1px solid #d6e2ea;border-bottom:1px solid #d6e2ea;padding:0;min-width:136px;background:white;vertical-align:top}
+.editor-cell:last-child{border-right:0}.editor-cell textarea{display:block;width:100%;min-height:52px;border:0;outline:0;background:transparent;font-size:15px;line-height:1.5;padding:10px;color:inherit;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+.editor-cell textarea:focus-visible{outline:0}.editor-cell.selected{box-shadow:inset 0 0 0 2px #16a34a;z-index:1}
+.editor-cell.source-header{background:#e7eef9;color:#234f86;font-weight:600}.editor-cell.source-highlight{background:#fdf4ec;color:#a84b00}
+.editor-cell textarea::placeholder{color:#9ca3af;font-weight:400}
+.rich-cell textarea{background:#f8fafc;color:#64748b;cursor:default}.rich-note{display:block;font-size:11px;color:#53657a;padding:0 10px 6px}
+.editor-help{font-size:13px;color:#64748b;margin-top:9px;line-height:1.5}.editor-options{display:flex;gap:16px;flex-wrap:wrap;margin-top:13px;padding-top:12px;border-top:1px solid #e5e7eb}
+.editor-options label{display:flex;align-items:center;gap:6px;font-size:13px}.editor-options input{accent-color:#16a34a}
+#editorStatus{min-height:20px}.editor-note{padding:8px 10px;background:#fffbeb;border-radius:6px;color:#92400e;font-size:13px;margin-bottom:9px}
+@media(max-width:600px){.editor-group{border:0;padding:0}.editor-mode button{padding:6px 10px}.editor-btn{min-height:38px}.editor-cell{min-width:118px}.editor-scroll{max-height:450px}}
 </style>
 </head>
 <body class="bg-gray-50 text-gray-800 font-sans min-h-screen p-6">
@@ -28,36 +55,64 @@ body .border-l-green-500{border-left-color:#22c55e}
         <h1 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
           <!-- SVG 圖示 -->
           <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" class="text-green-600" viewBox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" y1="20" x2="15" y2="20"></line><line x1="12" y1="4" x2="12" y2="20"></line></svg>
-          Divi 「文字模組」專用防彈表格生成器 (RWD 版)
+          Divi 視覺化表格編輯器
         </h1>
         <p class="text-gray-500 mt-1 text-sm">
-          免安裝、免指令！貼上您的原始 HTML 表格，自訂顏色後複製「防彈內聯樣式代碼」，直接貼入 Divi 文字模組即可。
+          直接編輯表格文字、欄列與配色，或匯入既有 HTML。完成後一鍵複製至 Divi 文字模組。
         </p>
       </div>
     </div>
+
+    <section class="bg-white p-5 rounded-xl shadow-sm border border-gray-200" aria-labelledby="editorHeading">
+      <div class="editor-top">
+        <h2 id="editorHeading" class="text-lg font-semibold">1. 編輯表格內容</h2>
+        <div class="editor-mode" role="group" aria-label="編輯模式">
+          <button type="button" data-editor-mode="visual" aria-pressed="true">視覺化編輯</button>
+          <button type="button" data-editor-mode="raw" aria-pressed="false">匯入／編輯 HTML</button>
+        </div>
+      </div>
+      <div id="visualEditor">
+        <div class="editor-toolbar" role="group" aria-label="表格操作">
+          <div class="editor-group">
+            <button type="button" class="editor-btn" id="newTable">新建空白表格</button>
+            <button type="button" class="editor-btn" id="undoEdit">↶ 復原</button>
+            <button type="button" class="editor-btn" id="redoEdit">↷ 重做</button>
+          </div>
+          <div class="editor-group">
+            <button type="button" class="editor-btn" id="insertRow">＋ 下方新增列</button>
+            <button type="button" class="editor-btn danger" id="deleteRow">− 刪除列</button>
+            <button type="button" class="editor-btn" id="insertCol">＋ 右方新增欄</button>
+            <button type="button" class="editor-btn danger" id="deleteCol">− 刪除欄</button>
+          </div>
+          <div class="editor-group">
+            <button type="button" class="editor-btn" id="cellHighlight" aria-pressed="false">單格重點</button>
+            <button type="button" class="editor-btn" id="rowHighlight" aria-pressed="false">整列重點</button>
+            <button type="button" class="editor-btn" id="clearCell">清空格</button>
+            <button type="button" class="editor-btn" id="convertCell">轉純文字</button>
+          </div>
+        </div>
+        <div class="editor-meta"><strong id="editorDimensions"></strong><span id="editorSelection"></span></div>
+        <p class="editor-note" id="structureNotice" hidden>此表格有合併格、欄群組或不規則欄位；仍可編輯文字及重點，但新增／刪除欄列請使用 HTML 模式，以保護原始結構。</p>
+        <div id="editorGrid" class="editor-scroll" aria-label="可編輯表格"></div>
+        <p class="editor-help">點選任一格輸入文字，Tab 切換格子。可從 Excel 複製多欄資料後貼入指定格；表格會自動擴充。含連結、圖片或其他格式的格子會保留原始內容，需轉純文字後才能直接修改。</p>
+      </div>
+      <div id="rawEditor" hidden>
+        <label for="inputHtml" class="text-sm font-medium">原始表格 HTML</label>
+        <textarea id="inputHtml" class="w-full h-48 p-3 text-sm font-mono border border-gray-300 rounded-lg outline-none" placeholder="在此貼上您的 &lt;table&gt;...&lt;/table&gt;"></textarea>
+        <p class="editor-help">貼上後即時更新預覽，或點選「視覺化編輯」繼續修改。若含合併儲存格，不會自動拆開。</p>
+      </div>
+      <p id="editorStatus" class="editor-help" role="status" aria-live="polite"></p>
+      <div class="editor-options">
+        <label><input type="checkbox" id="firstRowHeader" checked> 無表頭時，將第一列視為表頭</label>
+        <label><input type="checkbox" id="removeBlankRows"> 移除純空白列（合併儲存格保留）</label>
+      </div>
+    </section>
 
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
       
       <!-- 左側：設定區 -->
       <div class="lg:col-span-4 space-y-6">
         
-        <!-- 1. 原始碼輸入 -->
-        <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
-          <h2 class="text-lg font-semibold mb-3 flex items-center gap-2">
-            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-500" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-            1. 貼上原始 Table 語法
-          </h2>
-          <textarea
-            id="inputHtml"
-            class="w-full h-48 p-3 text-sm font-mono border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none"
-            placeholder="在此貼上您的 <table>...</table>"
-          ></textarea>
-          <div class="option-list">
-            <label><input type="checkbox" id="firstRowHeader" checked> 無表頭時，將第一列視為表頭</label>
-            <label><input type="checkbox" id="removeBlankRows"> 移除純空白列（合併儲存格保留）</label>
-          </div>
-        </div>
-
         <!-- 2. 顏色與樣式設定 -->
         <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
           <div class="flex justify-between items-center mb-4">
@@ -463,6 +518,7 @@ body .border-l-green-500{border-left-color:#22c55e}
         template.innerHTML=input;
         const source=template.content.querySelector('table');
         if(!source){clear('找不到 <table> 標籤，請確認格式是否正確。');return;}
+        if(template.content.querySelectorAll('table').length>1){clear('請一次匯入一張表格（不支援巢狀表格）。');return;}
         if(source.querySelector('table')){clear('目前不支援巢狀表格，請將內層表格獨立處理。');return;}
         const table=cleanNode(source);
         if(!table.rows.length){clear('表格沒有資料列。');return;}
@@ -544,6 +600,234 @@ body .border-l-green-500{border-left-color:#22c55e}
       if(success){copyB.classList.replace('bg-green-600','bg-blue-600');copyB.classList.replace('hover:bg-green-500','hover:bg-blue-500');}
       copyTimer=setTimeout(()=>{getEl('copyBtnText').textContent='一鍵複製防彈代碼';copyB.classList.replace('bg-blue-600','bg-green-600');copyB.classList.replace('hover:bg-blue-500','hover:bg-green-500');},2200);
     });
+    // 視覺編輯器與原始 HTML 共享同一份資料，不需要另外建立 Divi 表格。
+    let editTable=null, selectedRow=0, selectedCell=0, editorMode='visual';
+    const history=[], future=[];
+    const MAX_EDIT_ROWS=200, MAX_EDIT_COLS=50;
+    function editorSnapshot(){return {html:getEl('inputHtml').value,row:selectedRow,cell:selectedCell};}
+    function remember(){
+      history.push(editorSnapshot());if(history.length>60)history.shift();
+      future.length=0;
+    }
+    function parseEditor(html){
+      const template=document.createElement('template');template.innerHTML=html;
+      const tables=template.content.querySelectorAll('table');
+      if(tables.length!==1) throw new Error('視覺編輯需包含一張非巢狀表格。');
+      const table=cleanNode(tables[0]);
+      if(!table.rows.length||!rowsOf(table).some(r=>r.cells.length))throw new Error('表格至少需要一個儲存格。');
+      if(table.rows.length>MAX_EDIT_ROWS||getColumnCount(table)>MAX_EDIT_COLS)throw new Error('視覺編輯上限為 200 列、50 欄；仍可用 HTML 模式。');
+      return table;
+    }
+    function simpleGrid(table){
+      const rs=rowsOf(table), n=rs[0]?.cells.length||0;
+      // 不擅自重排合併格、欄群組、不規則表格。
+      return !!n && !table.querySelector('colgroup') && rs.every(r=>r.cells.length===n&&Array.from(r.cells).every(c=>c.colSpan===1&&c.rowSpan===1));
+    }
+    function plainCell(cell){return Array.from(cell.childNodes).every(n=>n.nodeType===Node.TEXT_NODE||n.nodeName==='BR');}
+    function cellText(cell){
+      const clone=cell.cloneNode(true);
+      clone.querySelectorAll('br').forEach(br=>br.replaceWith(document.createTextNode('\n')));
+      clone.querySelectorAll('img').forEach(img=>img.replaceWith(document.createTextNode(img.alt||'[圖片]')));
+      return clone.textContent;
+    }
+    function writeCell(cell,value){
+      cell.replaceChildren();
+      String(value).split(/\r?\n/).forEach((line,i)=>{if(i)cell.append(document.createElement('br'));cell.append(document.createTextNode(line));});
+    }
+    function editorHeader(row,table){
+      if(table.tHead?.rows.length)return row.parentElement===table.tHead;
+      return row===table.rows[0]&&(getEl('firstRowHeader').checked||Array.from(row.cells).every(c=>c.tagName==='TH'));
+    }
+    function editorMessage(text){getEl('editorStatus').textContent=text;}
+    function syncEditor(rebuild=true){
+      getEl('inputHtml').value=editTable.outerHTML;
+      generateTable();
+      if(rebuild)renderEditor();else updateEditorControls();
+    }
+    function selectCell(row,col){
+      selectedRow=row;selectedCell=col;
+      getEl('editorGrid').querySelectorAll('.editor-cell').forEach(el=>el.classList.toggle('selected',Number(el.dataset.row)===row&&Number(el.dataset.cell)===col));
+      updateEditorControls();
+    }
+    function activeCell(){return editTable?.rows[selectedRow]?.cells[selectedCell]||null;}
+    function updateEditorControls(){
+      const cell=activeCell(), regular=editTable&&simpleGrid(editTable);
+      const count=editTable?getColumnCount(editTable):0, rowCount=editTable?.rows.length||0;
+      getEl('editorDimensions').textContent=editTable?rowCount+' 列 × '+count+' 欄':'';
+      getEl('editorSelection').textContent=cell?'第 '+(selectedRow+1)+' 列 · 第 '+(selectedCell+1)+(regular?' 欄':' 格'):'請選取儲存格';
+      getEl('insertRow').disabled=!regular||!cell||rowCount>=MAX_EDIT_ROWS;
+      getEl('deleteRow').disabled=!regular||!cell||rowCount<=1;
+      getEl('insertCol').disabled=!regular||!cell||count>=MAX_EDIT_COLS;
+      getEl('deleteCol').disabled=!regular||!cell||count<=1;
+      getEl('cellHighlight').disabled=!cell;
+      getEl('rowHighlight').disabled=!cell;
+      getEl('clearCell').disabled=!cell;
+      getEl('convertCell').disabled=!cell||plainCell(cell);
+      getEl('cellHighlight').setAttribute('aria-pressed',String(!!cell?.classList.contains('highlight-cell')));
+      getEl('rowHighlight').setAttribute('aria-pressed',String(!!cell?.parentElement.classList.contains('highlight-cell')));
+      getEl('undoEdit').disabled=!history.length;
+      getEl('redoEdit').disabled=!future.length;
+      getEl('structureNotice').hidden=!!regular;
+    }
+    function renderEditor(){
+      if(!editTable)return;
+      const grid=getEl('editorGrid'), table=document.createElement('table');table.className='editable-grid';
+      const rows=rowsOf(editTable);
+      selectedRow=Math.max(0,Math.min(selectedRow,rows.length-1));
+      if(!rows[selectedRow].cells.length)selectedRow=rows.findIndex(r=>r.cells.length);
+      selectedCell=Math.max(0,Math.min(selectedCell,rows[selectedRow].cells.length-1));
+      const regular=simpleGrid(editTable);
+      if(regular){
+        const axis=table.createTHead().insertRow();
+        const corner=document.createElement('th');corner.className='editor-axis';corner.textContent='#';axis.append(corner);
+        for(let col=0;col<rows[0].cells.length;col++){
+          const th=document.createElement('th');th.className='editor-axis';th.scope='col';
+          let n=col+1,label='';while(n){n--;label=String.fromCharCode(65+n%26)+label;n=Math.floor(n/26);}
+          th.textContent=label;axis.append(th);
+        }
+      }
+      // 保留 row group，避免 rowspan=0 在預覽編輯區跨到其他群組。
+      let section=null,previous=null;
+      rows.forEach((sourceRow,r)=>{
+        if(sourceRow.parentElement!==previous){section=table.createTBody();previous=sourceRow.parentElement;}
+        const tr=section.insertRow();
+        if(regular){const axis=document.createElement('th');axis.scope='row';axis.className='editor-axis row-axis';axis.textContent=String(r+1);tr.append(axis);}
+        Array.from(sourceRow.cells).forEach((cell,c)=>{
+          const td=tr.insertCell();td.className='editor-cell';
+          td.dataset.row=r;td.dataset.cell=c;
+          td.colSpan=cell.colSpan;td.rowSpan=cell.rowSpan;
+          td.classList.toggle('source-header',editorHeader(sourceRow,editTable));
+          const hi=cell.classList.contains('highlight-cell')||sourceRow.classList.contains('highlight-cell');
+          td.classList.toggle('source-highlight',hi);
+          const input=document.createElement('textarea');input.rows=2;input.value=cellText(cell);
+          input.setAttribute('aria-label','第 '+(r+1)+' 列，第 '+(c+1)+' 格');
+          input.placeholder='輸入文字';input.readOnly=!plainCell(cell);
+          if(input.readOnly){input.title='含圖片、連結或格式；需先轉為純文字，或切到 HTML 模式';td.classList.add('rich-cell');}
+          input.addEventListener('focus',()=>{selectCell(r,c);});
+          // 一個焦點編輯階段保留一次復原紀錄，而不是每個字一筆。
+          let recorded=false;
+          input.addEventListener('blur',()=>{recorded=false;});
+          input.addEventListener('input',()=>{
+            if(input.readOnly)return;
+            if(!recorded){remember();recorded=true;}
+            writeCell(cell,input.value);syncEditor(false);
+          });
+          input.addEventListener('paste',e=>{
+            const data=e.clipboardData?.getData('text/plain')||'';
+            if(!data.includes('\t'))return;
+            e.preventDefault();
+            if(!regular){editorMessage('合併或不規則表格不支援多格貼上，請使用 HTML 模式。');return;}
+            pasteGrid(data,r,c);
+          });
+          td.append(input);
+          if(input.readOnly){const hint=document.createElement('span');hint.className='rich-note';hint.textContent='含格式／圖片／連結';td.append(hint);}
+        });
+      });
+      grid.replaceChildren(table);selectCell(selectedRow,selectedCell);
+    }
+    function addRowAfter(index){
+      const ref=editTable.rows[index], colCount=editTable.rows[0].cells.length;
+      let group=ref.parentElement, next=ref.nextElementSibling;
+      if(group.tagName==='THEAD'&&!next){group=editTable.tBodies[0]||editTable.createTBody();next=group.firstElementChild;}
+      const row=document.createElement('tr');group.insertBefore(row,next);
+      for(let i=0;i<colCount;i++)row.append(document.createElement(group.tagName==='THEAD'?'th':'td'));
+      return row.rowIndex;
+    }
+    function insertColumnAt(index){
+      rowsOf(editTable).forEach(row=>{
+        const before=row.cells[index]||null, reference=before||row.cells[row.cells.length-1];
+        row.insertBefore(document.createElement(row.parentElement.tagName==='THEAD'||(reference?.tagName==='TH'&&Array.from(row.cells).every(c=>c.tagName==='TH'))?'th':'td'),before);
+      });
+    }
+    function structure(action){
+      if(!editTable||!simpleGrid(editTable)||!activeCell())return;
+      const r=selectedRow,c=selectedCell;
+      if(getEl(action).disabled)return;
+      remember();
+      if(action==='insertRow') selectedRow=addRowAfter(r);
+      if(action==='deleteRow'){editTable.deleteRow(r);selectedRow=Math.min(r,editTable.rows.length-1);}
+      if(action==='insertCol'){insertColumnAt(c+1);selectedCell=c+1;}
+      if(action==='deleteCol'){rowsOf(editTable).forEach(row=>row.deleteCell(c));selectedCell=Math.min(c,editTable.rows[0].cells.length-1);}
+      syncEditor();editorMessage('已更新表格。可使用復原還原。');focusSelection();
+    }
+    function focusSelection(){getEl('editorGrid').querySelector('.selected textarea')?.focus({preventScroll:true});}
+    // Excel/Sheets TSV：支援引號包住的儲存格、雙引號跳脫、格內換行。
+    function parseTsv(text){
+      const rows=[];let row=[],value='',quoted=false,atStart=true;
+      const normalized=text.replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      for(let i=0;i<normalized.length;i++){
+        const ch=normalized[i];
+        if(quoted){
+          if(ch==='"'&&normalized[i+1]==='"'){value+='"';i++;}
+          else if(ch==='"')quoted=false;
+          else value+=ch;
+        }else if(ch==='"'&&atStart){quoted=true;atStart=false;}
+        else if(ch==='\t'){row.push(value);value='';atStart=true;}
+        else if(ch==='\n'){row.push(value);rows.push(row);row=[];value='';atStart=true;}
+        else {value+=ch;atStart=false;}
+      }
+      if(quoted)throw new Error('貼上資料的引號未結束，請重新複製。');
+      if(row.length||value||!rows.length||!normalized.endsWith('\n')){row.push(value);rows.push(row);}
+      return rows;
+    }
+    function pasteGrid(text,r,c){
+      let cells;try{cells=parseTsv(text);}catch(e){editorMessage(e.message);return;}
+      // TSV 可擴充現有表格，超出上限時不修改資料。
+      const cols=Math.max(...cells.map(row=>row.length)), requiredRows=r+cells.length, requiredCols=c+cols;
+      if(requiredRows>MAX_EDIT_ROWS||requiredCols>MAX_EDIT_COLS){editorMessage('貼上的範圍超過視覺編輯上限（200 列、50 欄）。');return;}
+      // 先檢查所有已存在的目標格，避免覆蓋原有連結或圖片。
+      for(let i=0;i<cells.length;i++)for(let j=0;j<cells[i].length;j++){
+        const existing=editTable.rows[r+i]?.cells[c+j];
+        if(existing&&!plainCell(existing)){editorMessage('貼上範圍包含富文字、連結或圖片，請先確認並轉成純文字。');return;}
+      }
+      remember();
+      while(editTable.rows[0].cells.length<requiredCols)insertColumnAt(editTable.rows[0].cells.length);
+      while(editTable.rows.length<requiredRows)addRowAfter(editTable.rows.length-1);
+      cells.forEach((row,i)=>row.forEach((v,j)=>writeCell(editTable.rows[r+i].cells[c+j],v)));
+      syncEditor();editorMessage('已貼上 '+cells.length+' 列 × '+cols+' 欄資料。');focusSelection();
+    }
+    function setEditorMode(mode){
+      if(mode==='visual'){
+        try{editTable=parseEditor(getEl('inputHtml').value);}
+        catch(e){editorMessage(e.message);return;}
+        renderEditor();
+      }
+      editorMode=mode;
+      getEl('visualEditor').hidden=mode!=='visual';
+      getEl('rawEditor').hidden=mode!=='raw';
+      document.querySelectorAll('[data-editor-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.editorMode===mode)));
+      editorMessage(mode==='visual'?'點選任一格即可編輯；新增及刪除會同步更新預覽。':'直接貼上 Divi 的表格 HTML；切回視覺編輯即可修改內容。');
+    }
+    function restoreEditor(from,to){
+      if(!from.length)return;
+      const next=from.pop();to.push(editorSnapshot());
+      getEl('inputHtml').value=next.html;selectedRow=next.row;selectedCell=next.cell;
+      try{editTable=parseEditor(next.html);renderEditor();generateTable();editorMessage('已還原表格。');focusSelection();}
+      catch(e){setEditorMode('raw');generateTable();editorMessage(e.message);}
+    }
+    function createBlank(){
+      remember();editTable=document.createElement('table');const body=editTable.createTBody();
+      for(let i=0;i<3;i++){const r=body.insertRow();for(let j=0;j<3;j++)r.insertCell();}
+      selectedRow=selectedCell=0;syncEditor();setEditorMode('visual');editorMessage('已建立 3 列 × 3 欄空白表格。可使用復原取回前一張表格。');focusSelection();
+    }
+    document.querySelectorAll('[data-editor-mode]').forEach(b=>b.addEventListener('click',()=>setEditorMode(b.dataset.editorMode)));
+    ['insertRow','deleteRow','insertCol','deleteCol'].forEach(id=>getEl(id).addEventListener('click',()=>structure(id)));
+    ['cellHighlight','rowHighlight'].forEach(id=>getEl(id).addEventListener('click',()=>{
+      const cell=activeCell();if(!cell)return;remember();
+      (id==='cellHighlight'?cell:cell.parentElement).classList.toggle('highlight-cell');
+      syncEditor();focusSelection();
+    }));
+    getEl('clearCell').addEventListener('click',()=>{const cell=activeCell();if(!cell)return;if(!plainCell(cell)&&!window.confirm('此格含格式、圖片或連結，確定清空？'))return;remember();writeCell(cell,'');syncEditor();focusSelection();});
+    getEl('convertCell').addEventListener('click',()=>{const cell=activeCell();if(!cell||plainCell(cell))return;if(!window.confirm('將移除該格的格式、連結及圖片，只保留文字。確定轉換？'))return;remember();writeCell(cell,cellText(cell));syncEditor();focusSelection();});
+    getEl('undoEdit').addEventListener('click',()=>restoreEditor(history,future));
+    getEl('redoEdit').addEventListener('click',()=>restoreEditor(future,history));
+    getEl('newTable').addEventListener('click',createBlank);
+    getEl('firstRowHeader').addEventListener('change',()=>{if(editorMode==='visual')renderEditor();});
+    let rawBefore=null;
+    getEl('inputHtml').addEventListener('focus',()=>{rawBefore=editorSnapshot();});
+    getEl('inputHtml').addEventListener('input',()=>{if(rawBefore){history.push(rawBefore);if(history.length>60)history.shift();future.length=0;rawBefore=null;}});
+    setEditorMode('visual');
+
     generateTable();
 
   </script>
